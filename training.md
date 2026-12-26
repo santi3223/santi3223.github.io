@@ -6,7 +6,7 @@ subtitle: An improved version of the README file on my main repo
 
 # **~~Pre~~ Seleccion-IOI-2026**
 
-### **Submissions in this repository: 532**
+### **Submissions in this repository: 619**
 
 ## Important Info
 
@@ -16,7 +16,7 @@ I will officially take part in IOI and IOAI:
 
 **============================================================================**
 
-*Last updated: July 5, 2026*
+*Last updated: December 26, 2026*
 
 
 [This repository](https://github.com/santi3223/Preseleccion-IOI-2026) contains my solutions, notes, and practice materials developed since the start of **2026** as part of my preparation for the **IOI**, **IOAI**, and other programming competitions.
@@ -59,34 +59,35 @@ For USACO problems in the complete list, the prefix indicates the section of the
 
 Codeforces profile: [santi3223](https://codeforces.com/profile/santi3223) (max rating: 1411)
 
-This repository currently contains **206 Codeforces problems**.
+This repository currently contains **240 Codeforces problems**.
 
 Below is a breakdown of the **Codeforces** problems I have solved in this repository by rating:
 
 | Rating | Count | Distribution |
 |--------:|------:|:-------------|
 | N/A     | 53 | █████████████████████████████████████████████████████ |
-| 800     | 17 | ██████████████████ |
+| 800     | 22 | ██████████████████████ |
 | 900     | 4  | ████ |
-| 1000    | 2  | ██ |
-| 1100    | 3  | ███ |
-| 1200    | 6  | ██████ |
-| 1300    | 7  | ███████ |
-| 1400    | 10 | ██████████ |
-| 1500    | 22 | ██████████████████████ |
-| 1600    | 16 | ████████████████ |
+| 1000    | 6  | ██████ |
+| 1100    | 4  | ████ |
+| 1200    | 7  | ███████ |
+| 1300    | 8  | ████████ |
+| 1400    | 18 | ██████████████████ |
+| 1500    | 25 | █████████████████████████ |
+| 1600    | 20 | ████████████████████ |
 | 1700    | 18 | ██████████████████ |
 | 1800    | 11 | ███████████ |
-| 1900    | 17 | █████████████████ |
+| 1900    | 18 | ██████████████████ |
 | 2000    | 10 | ██████████ |
 | 2100    | 5  | █████ |
 | 2200    | 3  | ███ |
 | 2300    | 1  | █ |
-| 2400    | 0  |  |
+| 2400    | 1  | █ |
 | 2500    | 1  | █ |
 | 2600    | 1  | █ |
 | 2700    | 2  | ██ |
 | 2800    | 1  | █ |
+| 3100    | 1  | █ |
 
 On Codeforces, problem ratings generally indicate relative difficulty, with higher ratings requiring more advanced problem-solving. Codeforces ratings are similar to Chess Elo ratings, but based on performance in Competitive Programming Contests.
 
@@ -99,12 +100,12 @@ Most problems with an N/A rating come from major competition rounds (Provincial,
 | ICPC                    | 21 | █████████████████████ |
 | Pre/Collegiate Contests | 10 | ██████████ |
 | April Fools CF contest  | 8  | ████████ |
-| Pending rating          | 7  | ███████ |
+| Pending rating          | 11 | ███████████ |
 | Other                   | 5  | █████ |
 
 ## Competitive Programming Profiles
-*Last updated: June 3, 2026*
-- Codeforces: [santi3223](https://codeforces.com/profile/santi3223) Total Submissions: 1577. 
-- AtCoder: [santi3223](https://atcoder.jp/users/santi3223) Total Submissions: 387.
-- CSES: [santi3223](https://cses.fi/user/221403). Total Submissions: 273.
-- Oj.uz: [santi3223](https://oj.uz/profile/santi3223) Total Submissions: 220.
+*Last updated: December 26, 2026*
+- Codeforces: [santi3223](https://codeforces.com/profile/santi3223) Total Submissions: 1719. 
+- AtCoder: [santi3223](https://atcoder.jp/users/santi3223) Total Submissions: 440.
+- CSES: [santi3223](https://cses.fi/user/221403). Total Submissions: 548.
+- Oj.uz: [santi3223](https://oj.uz/profile/santi3223) Total Submissions: 283.
